@@ -32,6 +32,6 @@
 <img width="64" height="64" alt="google-gemini-icon" src="https://github.com/user-attachments/assets/fbd814a0-f1ce-40cf-ac99-e9cfee47efd4" />
 
 # Projects:
-[FreeDee](https://github.com/deecoid-dev/freedee) - Simple 3D engine on Python I made. I dont have something to say about it, so read README
-
+- [FreeDee](https://github.com/deecoid-dev/freedee) - Simple 3D engine on Python I made. I dont have something to say about it, so read README
+- [Pickaxe](https://github.com/deecoid-dev/pickaxe) - Hammer++ inspired .map editor
 
