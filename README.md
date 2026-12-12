@@ -10,9 +10,6 @@
 ║         ║ ├──│» Gender: Nuclear-powered submarine missile cruiser АПРК K-141 ║ 
 ║         ║ ├──│» Languages: ENG and RUS                                       ║
 ║                                                                              ║
-║         ║ ├──│» More info at:                                                ║
-║           ║ ├──│» t.me/deecoidtransfer                                       ║
-║                                                                              ║
 ════════════════════════════════════════════════════════════════════════════════
 ```
 ![LOL](https://cyber.dabamos.de/88x31/m-lol.gif)
@@ -35,3 +32,6 @@
 - [FreeDee](https://github.com/deecoid-dev/freedee) - Simple 3D engine on Python I made. I dont have something to say about it, so read README
 - [Pickaxe](https://github.com/deecoid-dev/pickaxe) - Hammer++ inspired .map editor
 
+# Socials
+- [My Discord](https://discord.com/users/854281390899855381)
+- [Telegram Channel](https://t.me/deecoidtransfer)
