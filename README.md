@@ -1,14 +1,14 @@
 ```
 ════════════════════════════════════════════════════════════════════════════════
 ║                                                                              ║
-║     About:                                                                   ║
-║         ║ ├──│» name: deecoid                                                ║
-║             ├──│» also: zash, envy, dell                                     ║
-║         ║ ├──│» Age: 15                                                      ║
-║         ║ ├──│» vibecoder (shitcoder)                                        ║
-║         ║ ├──│» Living in a perfect country called: Belarus                  ║
-║         ║ ├──│» Gender: Nuclear-powered submarine missile cruiser АПРК K-141 ║ 
-║         ║ ├──│» Languages: ENG and RUS                                       ║
+║     about:                                                                   ║
+║       │» name: deecoid                                                       ║
+║         │» also: zash, envy, dell                                            ║
+║         │» Age: 15                                                           ║
+║         │» vibecoder (shitcoder)                                             ║
+║         |» Living in a perfect country called: Belarus                       ║
+║         │» Gender: Nuclear-powered submarine missile cruiser АПРК K-141      ║ 
+║         │» Languages: ENG and RUS                                            ║
 ║                                                                              ║
 ════════════════════════════════════════════════════════════════════════════════
 ```
