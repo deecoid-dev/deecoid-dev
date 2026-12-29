@@ -42,6 +42,10 @@
 <p align="center">
   <a href="https://github.com/deecoid-dev/pickaxe"><b>Pickaxe</b></a> — Hammer++ inspired .map editor
 </p>
+</p>
+<p align="center">
+  <a href="https://github.com/deecoid-dev/filetomp4"><b>FileToVideo</b></a> — Encode (and decode!) any file to video!
+</p>
 <h2 align="center">Socials:</h2>
 <p align="center">
   <a href="https://discord.com/users/854281390899855381"><b>My Discord</b></a>
