@@ -53,4 +53,6 @@
   <a href="https://discord.com/users/854281390899855381"><b>My Discord</b></a>
   &nbsp;·&nbsp;
   <a href="https://t.me/deecoidtransfer"><b>Telegram Channel</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://deecoid-dev.github.io/"><b>My site</b></a>
 </p>
