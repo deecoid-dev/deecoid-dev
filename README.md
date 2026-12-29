@@ -12,6 +12,8 @@
 ║      │» Gender: Nuclear-powered submarine missile cruiser АПРК K-141         ║
 ║      │» Languages: ENG and RUS                                               ║
 ║                                                                              ║
+║      100% vibecoded, zero lines by human hands                               ║
+║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
 
